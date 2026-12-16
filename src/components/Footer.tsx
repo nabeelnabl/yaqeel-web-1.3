@@ -19,8 +19,11 @@ export const Footer: React.FC = () => (
         <li><Link to="/console">Console</Link></li>
         <li><Link to="/yaqeel-ai">Yaqeel AI</Link></li></ul></div>
       <div><h4 className={h}>Legal</h4><ul className={col}>
-        <li><Link to="/privacy">Privacy</Link></li><li><Link to="/terms">Terms</Link></li>
-        <li><Link to="/refund">Refunds</Link></li><li><Link to="/delete-account">Delete account</Link></li></ul></div>
+        <li><Link to="/privacy">Privacy</Link></li>
+        <li><Link to="/student-data">Student data requests</Link></li>
+        <li><Link to="/terms">Terms</Link></li>
+        <li><Link to="/refund">Refunds</Link></li>
+        <li><Link to="/delete-account">Delete account</Link></li></ul></div>
       <div><h4 className={h}>Contact</h4><ul className={col}>
         <li><Link to="/support">Support</Link></li>
         <li><a href="tel:+918590028549">+91 85900 28549</a></li>

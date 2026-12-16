@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { SEO } from '../components/SEO';
 import { Navbar } from '../components/Navbar';
 import { Footer } from '../components/Footer';
@@ -27,7 +28,7 @@ export const PrivacyPolicyPage: React.FC = () => {
           </p>
 
           <span className="inline-block mt-4 text-xs font-mono text-mute">
-            Last updated: May 2026
+            Last updated: December 2026
           </span>
         </div>
       </section>
@@ -91,9 +92,44 @@ export const PrivacyPolicyPage: React.FC = () => {
 
           <hr className="border-neutral-200/70" />
 
+          <div id="student-app" className="scroll-mt-24">
+            <h2 className="text-xl sm:text-2xl font-bold text-neutral-900 font-display mb-3">
+              5. Yaqeel Student App (Students and Parents)
+            </h2>
+            <div className="space-y-4">
+              <p>
+                Yaqeel Student lets students and parents view the records their school, tuition centre or madrasa keeps in Yaqeel.
+              </p>
+              <p>
+                <strong className="font-semibold text-neutral-900">What we use.</strong> Your mobile number, to sign you in, and an account ID linked to it. After you sign in, the app shows the records your school has added: name, photo, class, attendance, exam marks and, if the school has turned it on, fees and receipts.
+              </p>
+              <p>
+                <strong className="font-semibold text-neutral-900">How you sign in.</strong> We send a code to your mobile number by SMS or WhatsApp. The companies that deliver the message receive your number and the code so they can deliver it. Your sign-in is kept on your phone until you sign out.
+              </p>
+              <p>
+                <strong className="font-semibold text-neutral-900">What we do not do.</strong> The app has no ads and no tracking. We do not sell student data. You cannot change school records or pay fees in the app.
+              </p>
+              <p>
+                <strong className="font-semibold text-neutral-900">Who can see a student&apos;s records.</strong> In this app, records are shown only to a person signed in with the mobile number the school has saved for that student. The school&apos;s own staff see them in Yaqeel.
+              </p>
+              <p>
+                <strong className="font-semibold text-neutral-900">Children.</strong> Student records are added by the school, not collected from the child. If a child uses the app, it should be with the permission of a parent or the school.
+              </p>
+              <p>
+                <strong className="font-semibold text-neutral-900">Correcting or deleting data.</strong> The school owns these records. To correct or delete them, or to stop a mobile number from seeing them, ask your school. To delete your sign-in account, or if your school does not reply, see{' '}
+                <Link to="/student-data" className="text-blue-600 underline">
+                  Student data requests
+                </Link>
+                .
+              </p>
+            </div>
+          </div>
+
+          <hr className="border-neutral-200/70" />
+
           <div>
             <h2 className="text-xl sm:text-2xl font-bold text-neutral-900 font-display mb-3">
-              5. Contact Us
+              6. Contact Us
             </h2>
             <p>
               If you have any questions or concerns regarding our privacy practices or this Privacy Policy, please contact our data compliance desk at:

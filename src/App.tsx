@@ -7,6 +7,7 @@ import { ConsolePage } from './pages/ConsolePage';
 import { ParentAppPage } from './pages/ParentAppPage';
 import { OneToOnePage } from './pages/OneToOnePage';
 import { PrivacyPolicyPage } from './pages/PrivacyPolicyPage';
+import { StudentDataPage } from './pages/StudentDataPage';
 import { DeleteAccountPage } from './pages/DeleteAccountPage';
 import { TermsPage } from './pages/TermsPage';
 import { RefundPage } from './pages/RefundPage';
@@ -52,6 +53,7 @@ export const App: React.FC = () => {
         <Route path="/yaqeel-ai" element={<YaqeelAiPage />} />
         <Route path="/ai" element={<Navigate to="/yaqeel-ai" replace />} />
         <Route path="/privacy" element={<PrivacyPolicyPage />} />
+        <Route path="/student-data" element={<StudentDataPage />} />
         <Route path="/delete-account" element={<DeleteAccountPage />} />
         <Route path="/terms" element={<TermsPage />} />
         <Route path="/refund" element={<RefundPage />} />

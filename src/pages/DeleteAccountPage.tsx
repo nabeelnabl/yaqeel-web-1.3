@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { SEO } from '../components/SEO';
 import { Navbar } from '../components/Navbar';
 import { Footer } from '../components/Footer';
@@ -46,6 +47,14 @@ export const DeleteAccountPage: React.FC = () => {
 
           <p className="mt-4 text-base sm:text-lg text-mute max-w-xl mx-auto leading-relaxed">
             We are sorry to see you go. Deleting your account is permanent &mdash; please read the guidelines below before initiating the request.
+          </p>
+
+          <p className="mt-6 text-sm text-ink/80">
+            This page is for institute owners. Student or parent? See{' '}
+            <Link to="/student-data" className="font-semibold text-blue-600 underline">
+              Student data requests
+            </Link>
+            .
           </p>
         </div>
       </section>
